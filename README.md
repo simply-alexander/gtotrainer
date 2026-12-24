@@ -2,8 +2,6 @@
 
 Heads-up no-limit hold'em training built with FastAPI and a responsive web UI. Full hands are simulated, every decision is scored, and EV deltas make it easy to drill and review.
 
-Hosted app: [gto.alexandersumer.com](https://gto.alexandersumer.com/)
-
 ## Prerequisites
 
 - Python **3.13.7** (matches CI and the published container images).
