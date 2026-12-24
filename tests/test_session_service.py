@@ -693,8 +693,7 @@ def test_equal_ev_actions_all_considered_best() -> None:
 
     # With noise-level differences, raise should be best despite lowest freq
     best_idx_noise = _best_index(opts_with_noise)
-    assert opts_with_noise[best_idx_noise].key == "raise", \
-        "Best action should be determined by EV, not frequency"
+    assert opts_with_noise[best_idx_noise].key == "raise", "Best action should be determined by EV, not frequency"
 
 
 def test_out_of_policy_ev_gain_scores_as_loss() -> None:
